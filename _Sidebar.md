@@ -1,4 +1,7 @@
+<div align="center">  
 [[https://raw.githubusercontent.com/DragonsAscent/BetterModel_Community/master/images/Logo_Enlarged.png]]
+</div>
+
 ### Plugin info
 - [General configuration](https://github.com/DragonsAscent/BetterModel_Community/wiki/General-configuration)
 - [Command](https://github.com/DragonsAscent/BetterModel_Community/wiki/Command)
