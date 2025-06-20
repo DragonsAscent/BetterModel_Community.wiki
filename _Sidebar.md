@@ -1,5 +1,5 @@
 <div align="center">  
-[[https://raw.githubusercontent.com/DragonsAscent/BetterModel_Community/master/images/Logo_Enlarged.png]]
+<img src="https://raw.githubusercontent.com/DragonsAscent/BetterModel_Community/master/images/Logo_Enlarged.png" width="100">
 </div>
 
 ### Plugin info
