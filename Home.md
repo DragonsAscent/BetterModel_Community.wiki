@@ -1,12 +1,16 @@
 <div align="center">  
+[[https://raw.githubusercontent.com/DragonsAscent/BetterModel_Community/master/images/Logo_Enlarged.png]]
 
-![0](https://github.com/user-attachments/assets/d9b46080-e7ab-4e12-a395-174c94e63cea)  
 Welcome to BetterModel Wiki!
-
 </div>
 
 ### What is BetterModel?
-BetterModel allows you to **import BlockBench model**, **play animation**, **custom hit box**.
+With BetterModel you are able to do many things like...
+* [Import BlockBench models](https://github.com/DragonsAscent/BetterModel_Community/wiki/Create-your-own-model-using-BlockBench)
+* [Play animations](https://github.com/DragonsAscent/BetterModel_Community/wiki/Command)
+* [Apply custom hitboxes](https://github.com/DragonsAscent/BetterModel_Community/wiki/Create-your-own-model-using-BlockBench#bone-tag)
+* [Disguise players using imported models](https://github.com/DragonsAscent/BetterModel_Community/wiki/Command#command)
+* and more!
 
 ### Example video (YouTube)
 [Default logic](https://youtu.be/67IVo9KduW4?si=bj6MBIyuMO3AGvyK)  
