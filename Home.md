@@ -20,7 +20,7 @@ With BetterModel you are able to do many things like...
 * [Import BlockBench models](https://github.com/DragonsAscent/BetterModel_Community/wiki/Create-your-own-model-using-BlockBench)
 * [Play animations](https://github.com/DragonsAscent/BetterModel_Community/wiki/Commands)
 * [Apply custom hitboxes](https://github.com/DragonsAscent/BetterModel_Community/wiki/Create-your-own-model-using-BlockBench#bone-tag)
-* [Disguise players using imported models](https://github.com/DragonsAscent/BetterModel_Community/wiki/Commands#command)
+* [Disguise players using imported models](https://github.com/DragonsAscent/BetterModel_Community/wiki/Commands#commands)
 * and more!
 
 ### Example video (YouTube)
