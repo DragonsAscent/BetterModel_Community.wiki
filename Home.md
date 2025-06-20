@@ -2,7 +2,11 @@
 [[https://raw.githubusercontent.com/DragonsAscent/BetterModel_Community/master/images/Logo_Enlarged.png]]
 
 Welcome to BetterModel Wiki!
-[SpigotMC](https://www.spigotmc.org/resources/121561/) | [GitHub](https://github.com/toxicity188/BetterModel) | [Modrinth](https://modrinth.com/plugin/bettermodel) | [Hangar](https://hangar.papermc.io/toxicity188/BetterModel)
+
+[![Modrinth](https://img.shields.io/badge/Modrinth-00AF5C?logo=modrinth&logoColor=white)](https://modrinth.com/plugin/bettermodel)
+[![Github](https://img.shields.io/badge/Github-ffffff?logo=github&logoColor=black)](https://github.com/toxicity188/BetterModel/releases)
+[![Hangar](https://img.shields.io/badge/Hangar-3399ff?logo=velocity&logoColor=white)](https://hangar.papermc.io/toxicity188/BetterModel)
+[![Github](https://img.shields.io/badge/SpigotMC-181717?logo=spigotmc&logoColor=white)](https://www.spigotmc.org/resources/bettermodel-lightweight-bb-model-engine-entity-animation-custom-hit-box-folia-supported.121561/)
 
 ![Maven Central Version](https://img.shields.io/maven-central/v/io.github.toxicity188/BetterModel?style=for-the-badge)
 [![GitHub Release](https://img.shields.io/github/v/release/toxicity188/BetterModel?display_name=release&style=for-the-badge&logo=kotlin)](https://github.com/toxicity188/BetterModel/releases/latest)
