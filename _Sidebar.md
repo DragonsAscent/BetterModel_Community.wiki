@@ -1,5 +1,7 @@
 <div align="center">  
 <img src="https://raw.githubusercontent.com/DragonsAscent/BetterModel_Community/master/images/Logo_Enlarged.png" width="100">
+
+[Return Home](https://github.com/DragonsAscent/BetterModel_Community/wiki)
 </div>
 
 ### Plugin info
