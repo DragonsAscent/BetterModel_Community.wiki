@@ -5,7 +5,7 @@
 ### Plugin info
 - [FAQ](https://github.com/DragonsAscent/BetterModel_Community/wiki/FAQ)
 - [General configuration](https://github.com/DragonsAscent/BetterModel_Community/wiki/General-configuration)
-- [Command](https://github.com/DragonsAscent/BetterModel_Community/wiki/Command)
+- [Command](https://github.com/DragonsAscent/BetterModel_Community/wiki/Commands)
 - [ModelEngine compatibility](https://github.com/DragonsAscent/BetterModel_Community/wiki/ModelEngine-compatibility)
 
 ### Model tutorial
