@@ -1,22 +1,17 @@
-### Command
-BetterModel has some commands.
-```
-/bettermodel reload
-/bettermodel spawn <model> <entity type> <scale>
-/bettermodel disguise <model>
-/bettermodel undisguise
-/bettermodel limb <true/false>
-/bettermodel play <model> <animation>
-```
-- reload - reloads this plugin.
-- spawn - spawns entity with model.
-- disguise - disguises self.
-- undisguise - undisguises self
-- limb <true/false> - Shows/Hides player limb.
-- play - Plays player animation.
+### Commands
+
+| Command                                     | Description                        |
+|--------------------------------------------|------------------------------------|
+| `/bettermodel reload`                      | Reloads BetterModel               |
+| `/bettermodel spawn <model> <type> <scale>`| Spawns an entity with a model           |
+| `/bettermodel disguise <model>`            | Disguises sender                     |
+| `/bettermodel undisguise`                  | Undisguises sender                   |
+| `/bettermodel limb <true/false>`           | Shows/Hides player limb            |
+| `/bettermodel play <model> <animation>`    | Plays a player animation             |
+
 
 ## citizens
-```
-/npc model <model> - set model
-/npc model - remove model
-```
+| Command                      | Description     |
+|-----------------------------|-----------------|
+| `/npc model <model>`        | Set model       |
+| `/npc model`                | Remove model    |
